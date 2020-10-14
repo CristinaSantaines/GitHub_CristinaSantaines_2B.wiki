@@ -1,1 +1,3 @@
-En esta wiki hablaré de una de mis películas de animación favorita __La novia cadáver.__
+En esta wiki hablaré sobre una de mis películas de animación favorita __La novia cadáver.__
+Y sobre sus personajes principales:
+
