@@ -1,1 +1,1 @@
-Welcome to the GitHub_CristinaSantaines_2B wiki!
+En esta wiki hablaré de una de mis películas de animación favorita __La novia cadáver.__
