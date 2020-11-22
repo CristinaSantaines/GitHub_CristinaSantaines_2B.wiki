@@ -2,4 +2,4 @@
 
 Victoria es la prometida de Victor.
 
-![Victoria](https://www.google.es/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F714946509568126356%2F&psig=AOvVaw3WiKT1ydUKJqySvK6i9SzN&ust=1606161339913000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJCz9bb3lu0CFQAAAAAdAAAAABAK)
+![Victoria](https://i.pinimg.com/originals/ce/da/c2/cedac282f66b58d0e82238fa3d3bfb35.jpg)
