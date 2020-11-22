@@ -4,7 +4,7 @@ En esta wiki hablaré sobre una de mis películas de animación favorita: __La n
 
 Sus personajes principales:
 
-| Personajes     |  Foto         |
+| Personajes     |  Foto         |Actor de doblaje|
 | ------------- |:-------------:|
-|[Víctor](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/wiki/V%C3%ADctor)  | ![Víctor](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/blob/master/Wikisource/Victor.jpg)|
+|[Víctor](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/wiki/V%C3%ADctor)  | ![Víctor] |(https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/blob/master/Wikisource/Victor.jpg)|
 |[Emily](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/wiki/Emily)     | ![Víctor](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/blob/master/Wikisource/emily.jpg)|
