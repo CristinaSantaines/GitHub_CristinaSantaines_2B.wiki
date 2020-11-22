@@ -8,3 +8,4 @@ Sus personajes principales:
 | ------------- |:-------------:|:-------------:|
 |[Víctor](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/wiki/V%C3%ADctor)  | ![Víctor](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/blob/master/Wikisource/Victor.jpg)| Jhonny Depp |
 |[Emily](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/wiki/Emily)     | ![Víctor](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/blob/master/Wikisource/emily.jpg)|Helena Bonham Carter |
+|[Victoria](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/wiki/V%C3%ADctor)  | ![Victoria](https://github.com/CristinaSantaines/GitHub_CristinaSantaines_2B/blob/master/Wikisource/victoria.jpg)| Emily Watson |
